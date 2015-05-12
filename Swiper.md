@@ -1,4 +1,4 @@
-The Swiper control is meant to be a lightweight, easy to use, good looking image carousel control.
+The Swiper control is meant to be a lightweight, easy to use, good looking image carousel control. Switch image by swiping left or right.
 
 # Feature list
 
@@ -6,8 +6,20 @@ The Swiper control is meant to be a lightweight, easy to use, good looking image
 * Async downloading and caching of images
 * The control exposes a command that tells you when you're close to the end of images to display, allowing you to lazy load more images.
 
+# How to use
+
+## Download using nuget 
+
+Install the package Flipper.Forms (https://www.nuget.org/packages/Flipper.Forms)
+
+## Reference the control namespace in Xaml page header
+
+`xmlns:flipper="clr-namespace:Flipper.Controls;assembly=Flipper"`
+
+## Add the control and set the Source property to a collection of strings (representing image URLs)
+
+`<flipper:Swiper Source="{Binding Items}" />`
+
 # Sample application
 
 A sample application is included in the source
-
-![Sample image](https://www.dropbox.com/s/eenitfku59ykk1a/Screenshot%202015-05-12%2014.57.06.png?dl=0)
