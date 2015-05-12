@@ -1,0 +1,1 @@
+The Swiper control is meant to be a lightweight, easy to use, good looking image carousel control.
